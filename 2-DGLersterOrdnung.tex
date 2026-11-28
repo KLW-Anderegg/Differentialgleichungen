@@ -928,7 +928,6 @@ Betrachten Sie das folgende Beispiel.
 \begin{ueb}{Integration durch Substitution}{ueb:substitution}
 
     Integrieren Sie die folgenden Funktionen.
-    Überprüfen Sie das Resultat durch Ableiten.
 
     \begin{enumerate}[label=\alph*)]
         \item \(f(t)=\sqrt{t^3+1}\cdot 3t^2\)
@@ -958,7 +957,32 @@ Betrachten Sie das folgende Beispiel.
 \end{ueb}
 
 
+\clearpage
+\emph{Lösungen:}
 
+\begin{enumerate}[label=\alph*)]
+    \item \(F(t)=\dfrac{2}{3}(t^3+1)^{3/2}+c\)
+
+    \item \(F(t)=-\dfrac{1}{2}\cos(t^2)+c\)
+
+    \item \(F(t)=\dfrac{1}{2}\ln(t^2+1)+c\)
+
+    \item \(F(t)=\dfrac{1}{21}(3t+5)^7+c\)
+
+    \item \(F(t)=-\dfrac{1}{6(t^2+3)^3}+c\)
+
+    \item \(F(t)=-\dfrac{2}{3}\sqrt{4-t^3}+c\)
+
+    \item \(F(t)=\dfrac{1}{2}(\ln t)^2+c\)
+
+    \item \(F(t)=-\dfrac{1}{2}e^{-t^2}+c\)
+
+    \item \(F(t)=-\ln|\cos(t)|+c\)
+
+    \item \(F(t)=\dfrac{1}{5}(\ln t)^5+c\)
+
+    \item \(F(t)=\dfrac{1}{4}(t^2+t)^4+c\)
+\end{enumerate}
 
 
 
@@ -985,7 +1009,7 @@ Das Musterbeispiel dazu wird in der Klasse erarbeitet.
 
 \begin{bsp}
     {Muster Separation der Variable}{musterSeparation}
-    \[\dot{x}(t) = \frac{x(t)}{t^2} \]
+    \[\dot{x}(t) = \frac{x(t)}{t^2} \qquad (t\neq 0)\]
     \karofeld{17}
     \pagebreak
     \karofeld{18}
@@ -1160,56 +1184,104 @@ Diese Aufgaben werden zusammen im Unterricht gelöst.
 \begin{ueb}{Anwendungen der Separation der Variablen}{ueb:anwendungen_separation}
 
     \begin{enumerate}
-        \item In einem Gefäss mit \qty{100}{\centi\meter\cubed}
-              Wasser sind \qty{50}{\gram} Salz aufgelöst.
-              Die Lösung wird durch ein ständiges Umrühren
-              homogen gehalten. Durch ein Rohr fliessen pro
-              Minute \qty{10}{\centi\meter\cubed} reines Wasser
-              ins Gefäss; in der gleichen Zeitspanne laufen
-              \qty{10}{\centi\meter\cubed} Salzwasser aus.
+        % \item In einem Gefäss mit \qty{100}{\centi\meter\cubed}
+        %       Wasser sind \qty{50}{\gram} Salz aufgelöst.
+        %       Die Lösung wird durch ein ständiges Umrühren
+        %       homogen gehalten. Durch ein Rohr fliessen pro
+        %       Minute \qty{10}{\centi\meter\cubed} reines Wasser
+        %       ins Gefäss; in der gleichen Zeitspanne laufen
+        %       \qty{10}{\centi\meter\cubed} Salzwasser aus.
 
-              Mit \(s(t)\) sei die im Gefäss vorhandene
-              Salzmenge zur Zeit \(t\) bezeichnet
+        %       Mit \(s(t)\) sei die im Gefäss vorhandene
+        %       Salzmenge zur Zeit \(t\) bezeichnet
+        %       (\(s\) in Gramm, \(t\) in Minuten).
+
+        %       \begin{enumerate}[label=\alph*)]
+        %           \item Stellen Sie die Differentialgleichung auf.
+
+        %                 \begin{enumerate}[label=\roman*)]
+        %                     \item Die Salzmenge, die in einer kleinen
+        %                           Zeitspanne \(h\) verloren geht, ist
+        %                           \[
+        %                               s(t)-s(t+h).
+        %                           \]
+
+        %                     \item Der Verlust an Salz kann
+        %                           näherungsweise auch wie folgt
+        %                           berechnet werden:
+        %                           \[
+        %                               \frac{s(t)}{100}\cdot 10h.
+        %                           \]
+
+        %                     \item \textbf{Bilanz:}
+        %                           Stellen Sie die beiden Terme aus
+        %                           i) und ii) gleich und leiten Sie
+        %                           eine Differentialgleichung für
+        %                           \(s(t)\) her.
+        %                 \end{enumerate}
+
+        %           \item Lösen Sie die Differentialgleichung
+        %                 mit der Anfangsbedingung \(s(0)=50\).
+
+        %           \item Wie viel Salz ist nach einer Stunde
+        %                 noch vorhanden?
+
+        %           \item Wann beträgt der Salzgehalt nur noch
+        %                 \qty{10}{\gram}?
+
+        %           \item Wie verändert sich die Differentialgleichung,
+        %                 wenn das einfliessende Wasser eine
+        %                 Salzkonzentration von
+        %                 \qty{0.01}{\gram\per\centi\meter\cubed}
+        %                 aufweist?
+
+        %           \item Lösen Sie die veränderte Differentialgleichung
+        %                 mit der Anfangsbedingung \(s(0)=50\)
+        %                 und berechnen Sie
+        %                 \[
+        %                     \lim_{t\to\infty}s(t).
+        %                 \]
+        %       \end{enumerate}
+        \item Ein Gefäss enthält \(1000\,\mathrm{cm^3}\) einer
+              Salzlösung, in der \(50\,\mathrm{g}\) Salz gelöst sind.
+              Die Lösung wird durch ständiges Umrühren homogen gehalten.
+              Durch ein Rohr fliessen pro Minute \(100\,\mathrm{cm^3}\)
+              reines Wasser ins Gefäss; in der gleichen Zeitspanne
+              laufen \(100\,\mathrm{cm^3}\) Salzwasser aus.
+
+              Mit \(s(t)\) sei die im Gefäss vorhandene Salzmenge
+              zur Zeit \(t\) bezeichnet
               (\(s\) in Gramm, \(t\) in Minuten).
 
-              \begin{enumerate}[label=\alph*)]
+              \begin{enumerate}
                   \item Stellen Sie die Differentialgleichung auf.
-
-                        \begin{enumerate}[label=\roman*)]
+                        \begin{enumerate}
                             \item Die Salzmenge, die in einer kleinen
                                   Zeitspanne \(h\) verloren geht, ist
                                   \[
                                       s(t)-s(t+h).
                                   \]
-
-                            \item Der Verlust an Salz kann
-                                  näherungsweise auch wie folgt
-                                  berechnet werden:
+                            \item Der Verlust an Salz kann näherungsweise
+                                  auch wie folgt berechnet werden:
                                   \[
-                                      \frac{s(t)}{100}\cdot 10h.
+                                      \frac{s(t)}{1000}\cdot 100h.
                                   \]
-
-                            \item \textbf{Bilanz:}
-                                  Stellen Sie die beiden Terme aus
-                                  i) und ii) gleich und leiten Sie
-                                  eine Differentialgleichung für
-                                  \(s(t)\) her.
+                            \item Bilanz: Setzen Sie die beiden Terme
+                                  näherungsweise gleich und leiten Sie
+                                  durch den Grenzübergang \(h\to 0\)
+                                  eine Differentialgleichung für \(s(t)\) her.
                         \end{enumerate}
 
-                  \item Lösen Sie die Differentialgleichung
-                        mit der Anfangsbedingung \(s(0)=50\).
+                  \item Lösen Sie die Differentialgleichung mit der
+                        Anfangsbedingung \(s(0)=50\).
 
-                  \item Wie viel Salz ist nach einer Stunde
-                        noch vorhanden?
+                  \item Wie viel Salz ist nach einer Stunde noch vorhanden?
 
-                  \item Wann beträgt der Salzgehalt nur noch
-                        \qty{10}{\gram}?
+                  \item Wann beträgt die Salzmenge nur noch \(10\,\mathrm{g}\)?
 
                   \item Wie verändert sich die Differentialgleichung,
-                        wenn das einfliessende Wasser eine
-                        Salzkonzentration von
-                        \qty{0.01}{\gram\per\centi\meter\cubed}
-                        aufweist?
+                        wenn das einfliessende Wasser eine Salzkonzentration
+                        von \(0.001\,\mathrm{g/cm^3}\) aufweist?
 
                   \item Lösen Sie die veränderte Differentialgleichung
                         mit der Anfangsbedingung \(s(0)=50\)
@@ -1298,10 +1370,10 @@ Diese Aufgaben werden zusammen im Unterricht gelöst.
                     \]
                     Nach einem Tag gilt
                     \[
-                        p(24\cdot 60)\approx 15.87.
+                        p(24\cdot 60)\approx 15.0
                     \]
                     Somit beherrscht man nach einem Tag noch
-                    ungefähr \(15.87\,\%\) des gelernten Stoffes.
+                    ungefähr \(15.0\,\%\) des gelernten Stoffes.
           \end{enumerate}
 \end{enumerate}
 

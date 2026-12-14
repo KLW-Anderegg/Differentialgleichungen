@@ -1432,35 +1432,35 @@ etwas wie die Kettenregel der Integration ist, so kann man die
 
 \textbf{Beweis}
 
-\vspace{3cm}
+\karofeld{3}
 
 \begin{bsp}{Partielle Integration 1}{}
     \(
     \int t\cos(t)\,dt
     \)
 
-    \vspace{2cm}
+    \karofeld{2}
 \end{bsp}
 
 \begin{bsp}{Partielle Integration 2}{}
 
     \(        \int t^2\sin(t)\,dt\)
 
-    \vspace{3cm}
+    \karofeld{3}
 \end{bsp}
 
 \begin{bsp}{Partielle Integration 3}{}
 
     \(\int \ln(t)\,dt\)
 
-    \vspace{3cm}
+    \karofeld{3}
 \end{bsp}
 
 
 \begin{bsp}{Partielle Integration 4}{}
     \(        \int \cos^2(t)\,dt\)
 
-    \vspace{14cm}
+    \karofeld{14}
 \end{bsp}
 
 \clearpage
@@ -1486,19 +1486,22 @@ etwas wie die Kettenregel der Integration ist, so kann man die
 
 
 
+\clearpage
+\textbf{Lösungen:}
 
+\begin{enumerate}
+    \item \((t-1)e^t+C\)
 
+    \item \(\dfrac{t^2}{2}\ln(t)-\dfrac{t^2}{4}+C\)
 
+    \item \((t^2-2t+2)e^t+C\)
 
+    \item \((t^2-2t)e^t+C\)
 
+    \item \(\ln|t+1|+\dfrac{1}{t+1}+C\)
 
-
-
-
-
-
-
-
+    \item \(\dfrac{e^t}{2}\bigl(\sin(t)-\cos(t)\bigr)+C\)
+\end{enumerate}
 
 \clearpage
 
@@ -1526,30 +1529,30 @@ erster Ordnung:
     Andernfalls nennt man sie \emph{inhomogen}.
 \end{definition}
 
-\begin{bsp}{Lineare Differentialgleichungen}{}
-    Bestimmen Sie für die folgenden Differentialgleichungen
-    jeweils die Funktionen \(p(t)\) und \(q(t)\).
-    Geben Sie ausserdem an, ob die Differentialgleichung
-    homogen oder inhomogen ist.
+% \begin{bsp}{Lineare Differentialgleichungen}{}
+%     Bestimmen Sie für die folgenden Differentialgleichungen
+%     jeweils die Funktionen \(p(t)\) und \(q(t)\).
+%     Geben Sie ausserdem an, ob die Differentialgleichung
+%     homogen oder inhomogen ist.
 
-    \begin{enumerate}
-        \item \(\displaystyle \dot{x}(t)=x(t)\sin(t)\)
+%     \begin{enumerate}
+%         \item \(\displaystyle \dot{x}(t)=x(t)\sin(t)\)
 
-              \(p(t)=\hspace{3cm}\quad q(t)=\)
+%               \(p(t)=\hspace{3cm}\quad q(t)=\)
 
-        \item \(\displaystyle \dot{x}(t)=\frac{2x(t)}{t}\)
+%         \item \(\displaystyle \dot{x}(t)=\frac{2x(t)}{t}\)
 
-              \(p(t)=\hspace{3cm}\quad q(t)=\)
+%               \(p(t)=\hspace{3cm}\quad q(t)=\)
 
-        \item \(\displaystyle \dot{x}(t)=\frac{x(t)}{2t}+t\)
+%         \item \(\displaystyle \dot{x}(t)=\frac{x(t)}{2t}+t\)
 
-              \(p(t)=\hspace{3cm}\quad q(t)=\)
+%               \(p(t)=\hspace{3cm}\quad q(t)=\)
 
-        \item \(\displaystyle \dot{x}(t)=\frac{x(t)}{t}-\frac{2}{t^2}\)
+%         \item \(\displaystyle \dot{x}(t)=\frac{x(t)}{t}-\frac{2}{t^2}\)
 
-              \(p(t)=\hspace{3cm}\quad q(t)=\)
-    \end{enumerate}
-\end{bsp}
+%               \(p(t)=\hspace{3cm}\quad q(t)=\)
+%     \end{enumerate}
+% \end{bsp}
 
 
 \subsubsection{Homogene lineare Differentialgleichungen erster Ordnung}
@@ -1560,7 +1563,7 @@ Separation der Variablen gelöst werden:
     \dot{x}(t)=p(t)x(t)
 \]
 
-\vspace{4cm}
+\karofeld{6}
 
 \begin{satz}{Allgemeine Lösung einer homogenen linearen Differentialgleichung}{}
     Die allgemeine Lösung der homogenen Differentialgleichung
@@ -1573,22 +1576,46 @@ Separation der Variablen gelöst werden:
 \end{satz}
 
 \begin{ueb}{Homogene lineare Differentialgleichungen}{}
-    Lösen Sie die homogenen linearen Differentialgleichungen
-    aus dem obigen Beispiel.
+    Bestimmen Sie für die folgenden Differentialgleichungen
+    jeweils die Funktionen \(p(t)\) und \(q(t)\).
+
+    Ermitteln Sie ausserdem die Lösungen der homogenen Differentialgleichugnen.
+
+    \begin{enumerate}
+        \item \(\displaystyle \dot{x}(t)=x(t)\sin(t)\)
+
+              %   \(p(t)=\hspace{3cm}\quad q(t)=\)
+
+        \item \(\displaystyle \dot{x}(t)=\frac{2x(t)}{t}\)
+
+              %   \(p(t)=\hspace{3cm}\quad q(t)=\)
+
+        \item \(\displaystyle \dot{x}(t)=\frac{x(t)}{2t}+t\)
+
+              %   \(p(t)=\hspace{3cm}\quad q(t)=\)
+
+        \item \(\displaystyle \dot{x}(t)=\frac{x(t)}{t}-\frac{2}{t^2}\)
+
+              %   \(p(t)=\hspace{3cm}\quad q(t)=\)
+    \end{enumerate}
 \end{ueb}
 
+\clearpage
 
+\textbf{Lösungen:}
 
+\begin{enumerate}
+    \item \(p(t)=\sin(t),\quad q(t)=0,\quad x_h(t)=c\,e^{-\cos(t)}\)
 
+    \item \(p(t)=\dfrac{2}{t},\quad q(t)=0,\quad x_h(t)=c\,t^2\)
 
+    \item \(p(t)=\dfrac{1}{2t},\quad q(t)=t,\quad x_h(t)=c\sqrt{|t|}\)
 
+    \item \(p(t)=\dfrac{1}{t},\quad q(t)=-\dfrac{2}{t^2},\quad x_h(t)=c\,t\)
+\end{enumerate}
 
-
-
-
-
-
-
+% Dabei ist \(c\in\mathbb{R}\) beliebig. In den Aufgaben 2 bis 4 gelten die Lösungen
+% jeweils auf den Intervallen \(t<0\) und \(t>0\) mit unabhängig wählbaren Konstanten.
 
 \clearpage
 
